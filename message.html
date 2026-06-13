@@ -1,0 +1,179 @@
+
+    <!DOCTYPE html>
+<html>
+<head>
+<title>Booking Message</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(
+    135deg,
+    #E9D5FF,
+    #D8B4FE,
+    #F5D0FE
+    );
+}
+
+.card{
+    width:600px;
+    background:white;
+    border-radius:30px;
+    overflow:hidden;
+    box-shadow:0 15px 50px rgba(124,58,237,0.15);
+}
+
+.header{
+    background:linear-gradient(
+    135deg,
+    #7C3AED,
+    #A78BFA
+    );
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+.header h1{
+    margin-top:10px;
+}
+
+.icon{
+    font-size:50px;
+}
+
+.content{
+    padding:30px;
+}
+
+.badge{
+    display:inline-block;
+    background:#DCFCE7;
+    color:#166534;
+    padding:8px 18px;
+    border-radius:20px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.details{
+    background:#FAFAFA;
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+.details p{
+    margin:10px 0;
+}
+
+.owner-msg{
+    background:#F3E8FF;
+    border-left:5px solid #7C3AED;
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:25px;
+}
+
+.owner-msg h3{
+    color:#7C3AED;
+    margin-bottom:10px;
+}
+
+.btn{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:30px;
+    background:linear-gradient(
+    135deg,
+    #7C3AED,
+    #A78BFA
+    );
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.btn:hover{
+    opacity:0.9;
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="card">
+
+    <div class="header">
+
+        <div class="icon">📩</div>
+
+        <h1>Booking Update</h1>
+
+    </div>
+
+    <div class="content">
+
+        <div class="badge">
+            ✅ Approved
+        </div>
+
+       <h2>Hello <span id="customerName"></span> 👋</h2>
+        <br>
+
+        <div class="details">
+
+            <p><b>Event:</b> <span id="eventType"></span></p>
+
+<p><b>Date:</b> <span id="eventDate"></span></p>
+
+<p><b>Package:</b> <span id="package"></span></p>
+        </div>
+
+        <div class="owner-msg">
+
+            <h3>📸 Owner Message</h3>
+
+            <p>
+                Thank you for choosing our photography service.
+                Your booking has been approved successfully.
+                We are excited to capture your special moments.
+                Our team will contact you shortly with further details.
+            </p>
+
+        </div>
+    
+<div><a href="events.html">
+    <button class="btn">⬅ Back</button></a>
+</div>
+
+        
+<script>
+document.getElementById("customerName").innerHTML =
+localStorage.getItem("customerName");
+
+document.getElementById("eventType").innerHTML =
+localStorage.getItem("eventType");
+
+document.getElementById("eventDate").innerHTML =
+localStorage.getItem("eventDate");
+
+document.getElementById("package").innerHTML =
+localStorage.getItem("package");
+</script>
+
+</body>
+</html>

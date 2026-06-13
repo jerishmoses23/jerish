@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Photo Gallery</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body{
+            margin:0;
+            padding:0;
+            text-align:center;
+            font-family:'Poppins',sans-serif;
+            background: linear-gradient(135deg,#667eea,#764ba2);
+        }
+
+        h1{
+            font-family:'Great Vibes',cursive;
+            font-size:60px;
+            color:white;
+            background: rgba(0,0,0,0.2);
+            padding:20px;
+            margin:0;
+            text-shadow: 3px 3px 10px black;
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow{
+            from{
+                text-shadow:0 0 10px white;
+            }
+            to{
+                text-shadow:0 0 25px #ffeb3b;
+            }
+        }
+
+        .container{
+            margin-top:50px;
+        }
+
+        button{
+            width:300px;
+            padding:15px;
+            font-size:20px;
+            border:none;
+            border-radius:15px;
+            color:white;
+            cursor:pointer;
+            transition:0.4s;
+            font-weight:bold;
+        }
+
+        button:hover{
+            transform:scale(1.1);
+        }
+
+        .wedding{
+            background:#e91e63;
+        }
+
+        .birthday{
+            background:#ff9800;
+        }
+
+        .engagement{
+            background:#8e24aa;
+        }
+
+        .corporate{
+            background:#1565c0;
+        }
+
+        hr{
+            width:60%;
+            border:2px solid white;
+        }
+
+        p{
+            color:white;
+            font-size:20px;
+            margin-top:20px;
+        }
+    </style>
+
+</head>
+<body>
+
+    <h1>📸 Our Photography Gallery 📸</h1>
+
+    <hr>
+
+    <p>Select a Gallery Category</p>
+
+    <div class="container">
+
+        <a href="wedding.html">
+            <button class="wedding">💖 Wedding Gallery</button>
+        </a>
+
+        <br><br>
+
+        <a href="birthday.html">
+            <button class="birthday">🎂 Birthday Gallery</button>
+        </a>
+
+        <br><br>
+
+        <a href="engagement.html">
+            <button class="engagement">💍 Engagement Gallery</button>
+        </a>
+
+        <br><br>
+
+        <a href="corporate.html">
+            <button class="corporate">💼 Corporate Gallery</button>
+        </a>
+
+    </div>
+
+</body>
+</html>
